@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+  <div class="todo-container"> <h1>Todo App</h1> 
+    <div class="input-row">
+         <input id="todoInput" type="text" placeholder="Add a new todo..." /> <button id="addTodo" class="primary-btn">Add</button> 
+        </div> 
+        <div class="search-input"> <input id="search" type="text" placeholder="Search todos..." /> </div> 
+        <div class="filters"> 
+            <button class="filter active" data-filter="all">All</button> 
+            <button class="filter" data-filter="active">Active</button> 
+            <button class="filter" data-filter="completed">Completed</button> 
+        </div> 
+        <ul id="todoList"></ul> 
+        <div class="todo-footer"> 1 active · 0 completed · 1 total </div> 
+    </div>
+
+
+<script src="app.js"></script>
+</body>
+</html> 

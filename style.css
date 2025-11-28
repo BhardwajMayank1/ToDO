@@ -1,0 +1,155 @@
+/* Page background and centering */
+body {
+margin: 0;
+padding: 0;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+background: #f3f4f6;
+}
+
+/* Center card */
+.todo-container {
+max-width: 800px;
+margin: 40px auto;
+background: #ffffff;
+border-radius: 16px;
+box-shadow: 0 10px 30px rgba(15, 23, 42, 0.15);
+padding: 32px 40px 40px;
+}
+
+/* Title */
+.todo-container h1 {
+margin: 0 0 24px;
+font-size: 32px;
+color: #111827;
+}
+
+/* Inputs */
+.input-row {
+display: flex;
+gap: 12px;
+margin-bottom: 16px;
+}
+
+.input-row input[type="text"] {
+flex: 1;
+padding: 14px 16px;
+border-radius: 10px;
+border: 1px solid #e5e7eb;
+font-size: 15px;
+outline: none;
+transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.input-row input[type="text"]:focus {
+border-color: #6366f1;
+box-shadow: 0 0 0 1px #6366f1;
+}
+
+/* Add button */
+.primary-btn {
+padding: 0 20px;
+border-radius: 10px;
+border: none;
+background: #6366f1;
+color: #ffffff;
+font-weight: 600;
+cursor: pointer;
+font-size: 15px;
+transition: background 0.15s, transform 0.05s;
+}
+
+.primary-btn:hover {
+background: #4f46e5;
+}
+
+.primary-btn:active {
+transform: translateY(1px);
+}
+
+/* Search input */
+.search-input {
+width: 100%;
+margin: 12px 0 20px;
+}
+
+.search-input input {
+width: 100%;
+padding: 12px 14px;
+border-radius: 10px;
+border: 1px solid #e5e7eb;
+font-size: 14px;
+outline: none;
+}
+
+.search-input input:focus {
+border-color: #6366f1;
+box-shadow: 0 0 0 1px #6366f1;
+}
+
+/* Filter buttons */
+.filters {
+display: flex;
+gap: 8px;
+margin-bottom: 20px;
+}
+
+.filter {
+padding: 6px 14px;
+font-size: 14px;
+border-radius: 999px;
+border: 1px solid #e5e7eb;
+background: #ffffff;
+cursor: pointer;
+color: #4b5563;
+transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.filter.active {
+background: #6366f1;
+color: #ffffff;
+border-color: #6366f1;
+}
+
+/* Todo list */
+#todoList {
+list-style: none;
+margin: 0;
+margin-top: 8px;
+padding: 0;
+}
+
+#todoList li {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 12px 16px;
+background: #ffffff;
+border-radius: 10px;
+border: 1px solid #e5e7eb;
+margin-bottom: 10px;
+font-size: 15px;
+}
+
+/* Delete button */
+#todoList li button {
+border: none;
+background: none;
+color: #ef4444;
+cursor: pointer;
+font-size: 16px;
+}
+
+/* Completed state (optional) */
+#todoList li.completed span {
+text-decoration: line-through;
+color: #9ca3af;
+}
+
+/* Footer counts */
+.todo-footer {
+margin-top: 14px;
+font-size: 13px;
+color: #6b7280;
+text-align: right;
+}
+
